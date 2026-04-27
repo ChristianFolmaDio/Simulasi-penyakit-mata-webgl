@@ -1,0 +1,139 @@
+/* GLOBAL STYLES */
+body { 
+  margin: 0; 
+  overflow: hidden; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+  background: #111; 
+}
+
+#app { 
+  position: fixed; 
+  top: 0; 
+  left: 0; 
+  width: 100%; 
+  height: 100%; 
+  z-index: 1; 
+}
+
+/* PANEL USER (KIRI BAWAH) */
+.ui-panel {
+  position: absolute; 
+  bottom: 30px; 
+  left: 30px; 
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.85);
+  color: white; 
+  padding: 20px; 
+  border-radius: 12px;
+  width: 320px; 
+  border: 1px solid #444;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+}
+
+h2 { margin: 0 0 15px 0; font-size: 18px; color: #4facfe; text-transform: uppercase; letter-spacing: 1px; }
+
+/* STYLE UNTUK SLIDER */
+input[type=range] { 
+  width: 100%; 
+  margin: 10px 0; 
+  cursor: pointer; 
+  accent-color: #4facfe;
+}
+
+.status-row { 
+  display: flex; 
+  justify-content: space-between; 
+  margin-top: 5px; 
+  font-weight: bold; 
+  font-size: 13px;
+}
+
+.badge { 
+  background: #222; 
+  padding: 2px 8px; 
+  border-radius: 4px; 
+  font-size: 11px; 
+  color: #4facfe; 
+  border: 1px solid #4facfe;
+}
+
+.note { 
+  font-size: 10px; 
+  color: #666; 
+  margin-top: 15px; 
+  font-style: italic; 
+  line-height: 1.4;
+}
+
+/* STYLE CHECKBOX PENYAKIT */
+.disease-toggles { display: flex; flex-direction: column; gap: 8px; margin-bottom: 10px; }
+.toggle-row { display: flex; align-items: center; cursor: pointer; font-size: 13px; color: #ddd; transition: 0.2s; }
+.toggle-row input { margin-right: 12px; width: 16px; height: 16px; cursor: pointer; }
+.toggle-row:hover { color: white; }
+
+/* ENVIRONMENT CONTROLS STYLES */
+.env-group h3 { 
+  font-size: 14px; 
+  color: #ffeb3b; 
+  margin: 0 0 12px 0; 
+  text-transform: uppercase; 
+  letter-spacing: 1px;
+}
+
+.sub-label { 
+  font-size: 11px; 
+  color: #aaa; 
+  display: block; 
+  margin-bottom: 4px; 
+}
+
+#objectSelector, #bgSelector {
+  width: 100%;
+  background: #222;
+  color: white;
+  border: 1px solid #444;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+#objectSelector:hover, #bgSelector:hover { border-color: #4facfe; }
+
+.control-row-env { margin-bottom: 12px; }
+
+/* PANEL DEBUG ILMIAH (KANAN ATAS) */
+.debug-panel {
+  position: absolute; 
+  top: 20px; 
+  right: 20px; 
+  z-index: 100;
+  width: 260px;
+  background: rgba(0, 20, 30, 0.95);
+  border: 1px solid #00d2ff;
+  color: #00d2ff;
+  padding: 15px;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(0, 210, 255, 0.2);
+}
+
+.debug-panel h3, .debug-panel h4 { 
+  margin: 0 0 8px 0; 
+  color: white; 
+  border-bottom: 1px solid #333; 
+  padding-bottom: 4px; 
+  text-transform: uppercase; 
+}
+
+.debug-panel h4 { margin-top: 12px; font-size: 11px; color: #aaa; }
+.debug-row { display: flex; justify-content: space-between; margin-bottom: 4px; }
+.math { color: #ffeb3b; font-weight: bold; }
+
+/* HR Styling */
+hr { border: 0; border-top: 1px solid #333; margin: 15px 0; }
